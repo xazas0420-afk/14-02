@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>4ubirthday</title>
+    <style>
+    body {
+    background: linear-gradient(to bottom, #ffdbdb, #ffdbdb);
+    text-align: center;
+    font-family: Arial, sans-serif;
+    padding-top: 50px;
+}
+
+h1 {
+    color: white;
+    font-size: 42px;
+    text-shadow: 2px 2px 8px #6600cc;
+}
+
+p {
+    font-size: 20px;
+    color: #2e004f;
+    background-color: rgba(255, 255, 255, 0.6);
+    display: inline-block;
+    padding: 15px;
+    border-radius: 15px;
+}
+</style>
+<script>
+function showMessage() {
+    document.getElementById("popup").style.display = "block";
+}
+</script>
+</head>
+
+<body>
+
+    <h1>
+    <img src="her.jpg" width="300"></h1>
+<br><br>
+<button onclick="showMessage()">Click Here</button>
+
+<div id="popup" style="display:none; margin-top:20px;">
+    <img src="wish.png" width="300">
+
+    <h2>
+    <video width="300" controls>
+    <source src="vid.mp4" type="video/mp4">
+</video></h2>
+
+<h3><video width="300" controls>
+    <source src="vid2.mp4" type="video/mp4">
+</video>
+</h3>
+    
+</div>
+</body>
+</html>
